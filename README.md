@@ -23,11 +23,7 @@ weather-app/
 ├── index.html          # HTML page structure
 ├── style.css           # Application styling
 ├── script.js           # Weather API and application logic
-│
 ├── README.md           # Project documentation
-├── .gitignore          # Files excluded from Git
-│
-└── config.js           # Optional local API configuration
 ```
 
 `config.js` is optional. If you use it, load it before `script.js` in `index.html`. It is a plain JavaScript file, not an environment-variable system.
