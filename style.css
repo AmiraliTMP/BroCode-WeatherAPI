@@ -1,0 +1,117 @@
+/*
+  GLOBAL PAGE STYLES
+  Apply a simple centered layout to the whole page.
+*/
+body {
+  font-family: Arial, sans-serif;
+  background-color: hsl(0, 0%, 95%);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Add space around the city search form. */
+.weatherForm {
+  margin: 20px;
+}
+
+/*
+  CITY INPUT
+  The large, bold input makes the search field easy to notice.
+*/
+.cityInput {
+  padding: 10px;
+  font-size: 2rem;
+  font-weight: bold;
+  border: 2px solid hsl(0, 0%, 20%, 0.3);
+  border-radius: 10px;
+  margin: 10px;
+  width: 300px;
+}
+
+/* Style the form's submit button. */
+button[type="submit"] {
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 2rem;
+  background-color: hsl(122, 39%, 50%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Darken the button when the user hovers over it. */
+button[type="submit"]:hover {
+  background-color: hsl(122, 39%, 40%);
+}
+
+/*
+  WEATHER CARD
+  JavaScript displays this element and inserts the weather information.
+  Flexbox stacks its children vertically and centers them.
+*/
+.card {
+  background: linear-gradient(
+    180deg,
+    hsl(210, 100%, 75%),
+    hsl(40, 100%, 75%)
+  );
+  padding: 50px;
+  box-shadow: 2px 2px 5px hsl(0, 0%, 0%, 0.5);
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+}
+
+/* General heading and paragraph spacing. */
+h1 {
+  font-size: 3.5rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+p {
+  font-size: 1.5rem;
+  margin: 5px 0;
+}
+
+/*
+  WEATHER RESULT CLASSES
+  These classes are added to elements created by script.js.
+*/
+.cityDisplay,
+.temperatureDisplay {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: hsla(0, 0%, 0%, 0.75);
+}
+
+/* Give humidity some separation from the other details. */
+.humidityDisplay {
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Make the weather description look distinct. */
+.descriptionDisplay {
+  font-style: italic;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+/* Make the weather emoji the most visually prominent detail. */
+.weatherEmoji {
+  margin: 0;
+  font-size: 7.5rem;
+}
+
+/* Error messages use a strong, readable style. */
+.errorDisplay {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: hsla(0, 0%, 0%, 0.75);
+}

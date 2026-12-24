@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Define the character encoding so text and symbols render correctly. -->
+    <meta charset="UTF-8" />
+
+    <!-- Make the layout scale correctly on phones, tablets, and desktops. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Load the stylesheet that controls the app's appearance. -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- The text shown in the browser tab. -->
+    <title>Weather App</title>
+  </head>
+
+  <body>
+    <!--
+      The form groups the city input and submit button.
+      Submitting it triggers the JavaScript submit event listener.
+    -->
+    <form class="weatherForm">
+      <!-- The user types the city to search for here. -->
+      <input
+        type="text"
+        class="cityInput"
+        placeholder="Enter City"
+        aria-label="City name"
+      />
+
+      <!-- type="submit" makes this button submit the form. -->
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <!--
+      JavaScript fills this container with the weather result or an error.
+      It starts hidden and is shown after a search.
+    -->
+    <div class="card" style="display: none"></div>
+
+    <!-- Load the app logic after the HTML elements have been created. -->
+    <script src="script.js"></script>
+  </body>
+</html>
